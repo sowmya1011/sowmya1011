@@ -26,7 +26,7 @@ I enjoy exploring how privacy principles can be translated into practical techni
 
 ## 📚 Certifications & Learning
 
-- DPDP Act –
+- DPDPA Certification - Completed (2026)
 - 
 
 ## 🚀 Practical Privacy Projects
